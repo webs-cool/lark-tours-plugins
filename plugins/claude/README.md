@@ -1,35 +1,26 @@
 # Lark.Tours
 
-Plan trips with 12 public tools. Compare travel dates, look up destinations and find links for flights, hotels, activities, transfers and rental cars. No sign-in or API key is required.
+Plan a trip with destination guides, daily itineraries and flexible dates. Compare travel weeks, then open a provider link to confirm the final price and availability. No Lark.Tours account or API key is required.
 
-## Gemini CLI
+## Try it in Claude
 
-```sh
-gemini extensions install https://github.com/webs-cool/lark-tours-plugins
-gemini mcp list
-```
+- “Find the Lisbon city guide, explain airport transport and suggest a two-day itinerary.”
+- “Compare seven nights in Barcelona for two adults, flying from Lisbon three months from now. Flag prices that need confirmation.”
+- “Find hotel reviews and activities in Paris. Show which details I need to enter with each provider.”
 
-## Claude Code
+## Installation in Claude Code
 
 ```text
 /plugin marketplace add webs-cool/lark-tours-plugins
 /plugin install lark-tours@lark-tours
 ```
 
-## Antigravity
+Open `/mcp` to check the connection. The plugin includes a trip-planning skill and one remote MCP server at https://lark.tours/travel-api/v1/mcp.
 
-Install the plugin from [the Antigravity plugin directory](https://github.com/webs-cool/lark-tours-plugins/tree/main/plugins/antigravity). Check the package with `agy plugin validate ./plugins/antigravity --strict`.
+## What gets shared
 
-## Other MCP clients
+The skill uses only the declared Lark.Tours connector. Travel criteria such as cities, dates, party size and preferences are sent to Lark.Tours. The service can use planning and travel providers to answer queries. Do not include names, account credentials, payment information or passport numbers. The plugin has no access to your private Travel Passport. See [Privacy](https://lark.tours/legal?tab=privacy) for handling of technical and referral records.
 
-Choose Streamable HTTP and enter `https://lark.tours/travel-api/v1/mcp`. Use the [connection guide and examples](https://lark.tours/agents) to verify setup. This repository distributes the connectors independently of listings in platform directories.
+Booking, changes and payment happen with external providers. Lark.Tours may earn a commission on partner links. Check dates, availability, cancellation terms and taxes at the provider before paying.
 
-## Try it
-
-> Compare seven nights in Barcelona for two adults, flying from Lisbon three months from now. Show me the available weeks and flag prices that need confirmation.
-
-> Find the Lisbon guide, explain airport transport and suggest a two-day itinerary.
-
-Only send travel criteria. Never include credentials, full names, passport or payment information. Live estimates depend on coverage. Verify final dates, price, taxes, availability and cancellation terms with the provider. Booking and payment take place there. Lark.Tours may earn a commission on partner links. The tools cannot access private accounts, take payment, book or cancel a reservation.
-
-[Privacy](https://lark.tours/legal?tab=privacy) · [Terms](https://lark.tours/legal?tab=terms) · [Support](https://lark.tours/contact)
+[Documentation](https://lark.tours/agents) · [Terms](https://lark.tours/legal?tab=terms) · [Support](https://lark.tours/contact)

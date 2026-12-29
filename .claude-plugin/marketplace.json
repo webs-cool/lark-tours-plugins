@@ -1,12 +1,19 @@
 {
   "name": "lark-tours",
-  "metadata": {"description": "Lark.Tours tools for travel planning, city guides and partner searches."},
-  "owner": {"name": "Lark.Tours", "email": "hi@lark.tours"},
-  "plugins": [{
-    "name": "lark-tours",
-    "source": "./plugins/claude",
-    "description": "Plan trips, explore city guides and compare travel dates.",
-    "version": "1.0.0",
-    "homepage": "https://lark.tours/agents"
-  }]
+  "metadata": {
+    "description": "Lark.Tours tools for travel planning, city guides and partner searches."
+  },
+  "owner": {
+    "name": "Lark.Tours",
+    "email": "hi@lark.tours"
+  },
+  "plugins": [
+    {
+      "name": "lark-tours",
+      "source": "./plugins/claude",
+      "description": "Plan trips, explore city guides and compare travel dates.",
+      "version": "1.0.1",
+      "homepage": "https://lark.tours/agents"
+    }
+  ]
 }

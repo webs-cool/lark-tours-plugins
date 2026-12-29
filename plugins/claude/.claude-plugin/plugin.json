@@ -1,6 +1,6 @@
 {
   "name": "lark-tours",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan trips with destination guides, daily itineraries, date comparisons and links to travel providers.",
   "author": {
     "name": "Vladislav Galibov",
@@ -15,5 +15,7 @@
     "mcp",
     "travel",
     "itinerary"
-  ]
+  ],
+  "displayName": "Lark.Tours",
+  "repository": "https://github.com/webs-cool/lark-tours-plugins"
 }
