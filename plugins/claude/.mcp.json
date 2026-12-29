@@ -1,0 +1,6 @@
+{
+  "lark-tours": {
+    "type": "http",
+    "url": "https://lark.tours/travel-api/v1/mcp"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "lark-tours",
+  "version": "1.0.0",
+  "description": "Plan trips with destination guides, daily itineraries, date comparisons and links to travel providers.",
+  "mcpServers": {
+    "lark-tours": {
+      "type": "http",
+      "url": "https://lark.tours/travel-api/v1/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

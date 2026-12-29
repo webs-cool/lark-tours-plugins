@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "lark-tours": {
+      "serverUrl": "https://lark.tours/travel-api/v1/mcp"
+    }
+  }
+}

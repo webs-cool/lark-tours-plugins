@@ -1,0 +1,19 @@
+{
+  "name": "lark-tours",
+  "version": "1.0.0",
+  "description": "Plan trips with destination guides, daily itineraries, date comparisons and links to travel providers.",
+  "author": {
+    "name": "Vladislav Galibov",
+    "url": "https://lark.tours"
+  },
+  "homepage": "https://lark.tours/agents",
+  "documentationUrl": "https://lark.tours/agents",
+  "privacyPolicyUrl": "https://lark.tours/legal?tab=privacy",
+  "termsOfServiceUrl": "https://lark.tours/legal?tab=terms",
+  "supportUrl": "https://lark.tours/contact",
+  "keywords": [
+    "mcp",
+    "travel",
+    "itinerary"
+  ]
+}

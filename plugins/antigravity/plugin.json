@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lark-tours",
+  "version": "1.0.0",
+  "description": "Plan trips with destination guides, daily itineraries, date comparisons and links to travel providers.",
+  "displayName": "Lark.Tours",
+  "suggestedPrompts": [
+    "Show me the travel services available through Lark.Tours.",
+    "Find the city guide and arrival information for Paris.",
+    "Compare seven-night trips from LIS to Barcelona for two adults three months from now."
+  ],
+  "logo": "assets/icon.png"
+}
