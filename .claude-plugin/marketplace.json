@@ -12,7 +12,7 @@
       "name": "lark-tours",
       "source": "./plugins/claude",
       "description": "Plan trips, explore city guides and compare travel dates.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "homepage": "https://lark.tours/agents"
     }
   ]
